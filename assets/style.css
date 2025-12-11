@@ -1,0 +1,266 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: rgb(237 236 234 / 48%);
+}
+
+.headerSec{
+    background-color: hsl(0, 0%, 100%);
+    display: flex;    
+    width: 100%;
+    position: fixed;
+    top: 0px;
+    padding: 0 60px;
+}
+.headerSec .title{
+    margin-left: 60px;
+    font-family: 'serif';
+}
+.headerSec .menu ul{
+    display: flex;
+    position: absolute;
+    top: 16px;
+    right: 200px;
+    gap: 25px;
+}
+.menu ul li{
+    list-style: none;
+    margin-right: 15px;
+}
+.menu ul li a{
+    text-decoration: none;
+    color: black;
+    text-transform: uppercase;
+    font-size: 14px;
+    font-family: serif;
+    font-weight: bold;
+}
+.menu ul li #user option{
+    border: none;
+    background: none;
+}
+.frontPge{
+    display: flex;
+    align-items: center;
+    gap: 80px;
+    margin-top: 50px;
+}
+.frontImg img{
+    width: 672px;
+    height: 637px;
+    margin-left: 100px;
+}
+.frontText {
+    color: rgb(17, 17, 17);
+    font-size: 18px;
+    margin: 120px 0 0 100px;
+}
+.frontText h4{
+    color: rgb(81, 79, 79);
+}
+.frontText p{
+    font-size: 16px;
+    font-family: 'serif';
+}
+.frontText #shopNowBtn {
+    text-transform: uppercase;
+    background-color: rgb(247, 45, 45);
+    width: 120px;
+    height: 35px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-family: ui-monospace;
+    margin-top: 20px;
+    font-weight: bolder;
+}
+
+/*PRODUCT SECTION CSS*/
+body{
+    margin: 0;
+    padding: 0;
+}
+#loader{
+    text-align: center;
+    margin: 80px;
+}
+.product_card{
+    border: 1px solid #fffdfd1a;
+    width: 312px;
+    height: 425px;
+    text-align: center;
+    margin: 20px;
+    padding: 10px;
+    box-shadow: 2px 2px 10px grey;
+}
+.product_img img{
+    width: 200px;
+    height: 200px;
+    margin-bottom: 30px;
+}
+/* .product_content{
+    background-color: rgb(249, 249, 201);
+    height: 120px;
+    padding: 20px;
+} */
+.product_content h3, p,h5{
+    padding: 0px;
+    margin: 2px;
+}
+.product_content button{
+    margin-top: 20px;
+    background-color: yellow;
+    width: 100px;
+    height: 30px;
+    border: 1px solid rgb(92, 92, 91);
+    border-radius: 4px;
+}
+.product_content #showMore{
+    color: rgb(171, 170, 170);
+    border: none;
+    background-color: transparent;
+    margin-top: 0px;
+}
+/* .product_description, .stock, .brand, .productMeta, .availabilityStatus{
+    font-size: 14px;
+    color: grey;
+    visibility: hidden;
+} */
+.product{
+    display: ruby;
+}
+
+
+
+
+
+
+
+/* LOGIN PAGE CSS */
+
+.loginForm{
+    width: 600px;
+    height: 550px;
+    margin: auto;
+    margin-top: 70px;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 45px;
+    background: #d1d3da; 
+}
+.loginForm h2{
+    text-align: center;
+    margin-bottom: 50px;
+    color: rgb(16, 1, 1);
+}
+.loginForm form {
+    margin-left: 90px;
+}
+.loginForm label {
+    color: rgb(1, 5, 14);
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+}
+.loginForm input {
+    width: 80%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: none;
+    border-radius: 5px;
+}
+.loginForm #showPassword {
+    width: auto;
+    margin-left: 0px;
+    margin-bottom: 0px;
+}
+.loginForm #fPassword {
+    margin-left: 210px;
+    margin-top: 20px;
+    color: rgb(12, 2, 2);
+    font-size: medium;
+    font-family: emoji;
+}
+.loginForm #account {
+    margin-left: 150px;
+    margin-top: 10px;
+    color: rgb(12, 2, 2);
+    font-size: medium;
+    font-family: emoji;
+}
+.loginForm #submit {
+    width: 30%;
+    padding: 10px;
+    margin-left: 100px;
+    background-color: rgb(4 102 7 / 76%);
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 30px;
+    text-transform: uppercase;
+    font-weight: bolder;
+    font-size: 16px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+
+
+
+
+
+/* REGISTRATION FORM CSS */
+
+
+.formArea{
+    width: 700px;
+    height: 630px;
+    margin: auto;
+    margin-top: 20px;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 45px;
+    background: #e1d2d2; 
+}
+.formArea h1{
+    text-align: center;
+    margin-bottom: 40px;
+    color: rgb(16, 1, 1);
+}
+.formArea .form_section{
+    margin-bottom: 20px;
+    margin-left: 120px;
+}
+.form_section label{
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    color: rgb(1, 5, 14);
+}
+.form_section input{
+    width: 80%;
+    padding: 10px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 7px;
+}
+#buttons{
+    width: 30%;
+    padding: 10px;
+    margin-left: 250px;
+    background-color: rgb(4 102 7 / 76%);
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    text-transform: uppercase;
+    font-weight: bolder;
+    font-size: 16px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.formArea p{
+    text-align: center;
+    margin-top: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+
+<body>
+    <div class="formArea">
+            <h1>Registration</h1>
+        <form>
+            <div class="form_section">
+                <label for="username">UserName <span
+                        style="color: rgb(246, 10, 10); font-size:12px">*</span></label><br>
+                <input type="text" id="username" placeholder="UserName" required><br><span
+                    id="username_error"></span><br>
+
+                <label for="mobile">Mobile<span style="color: rgb(246, 10, 10); font-size:12px">*</span></label><br>
+                <input type="number" id="mobile" required><br><span id="mobile_error"></span><br>
+
+
+                <label for="email">Email<span style="color: rgb(246, 10, 10); font-size:12px">*</span></label><br>
+                <input type="email" id="email" placeholder="ex:myname@example.com" required><br><span
+                    id="email_error"></span><br>
+
+                <label for="password">Password<span style="color: rgb(246, 10, 10); font-size:12px">*</span></label><br>
+                <input type="password" id="password" placeholder="Password" required><br><span
+                    id="password_error"></span><br>
+
+                <label for="confirm_password">Confirm Password<span
+                        style="color: rgb(246, 10, 10); font-size:12px">*</span></label><br>
+                <input type="password" id="confirm_password" placeholder="Confirm Password" required><br><span
+                    id="confirm_password_error"></span><br>
+            </div>
+            <Button type="button" id="buttons" onclick="checkValidation()">Register</Button>
+        </form>
+        <p>Already have an account? <a href="login.html">Login here</a></p>
+    </div>
+    <script src="assets/script.js"></script>
+</body>
+
+</html>
